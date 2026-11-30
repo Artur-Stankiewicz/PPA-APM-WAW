@@ -4,6 +4,9 @@ author: "Artur Stankiewicz"
 date: "`r Sys.Date()`"
 output:
   html_document:
+    self_contained: false
+    includes:
+      in_header: og-tags.html
     theme: flatly
     highlight: tango
     toc: true
@@ -75,6 +78,14 @@ library(sysfonts)
 library(showtext)
 font_add_google("Inter", "Inter")
 showtext_auto()
+```
+
+## Poster {.unnumbered}
+
+```{=html}
+<div style="margin: 16px 0 28px 0; text-align: center;">
+  <img src="poster.png" alt="Poster" style="max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 8px; box-shadow: 0 4px 16px rgba(15, 23, 42, 0.08);" />
+</div>
 ```
 
 # Część teoretyczna
