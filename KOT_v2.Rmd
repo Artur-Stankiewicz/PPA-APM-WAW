@@ -20,12 +20,15 @@ output:
 
 ```{=html}
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500&display=swap');
 
 html, body, p, li, span, a, h1, h2, h3, h4, h5, h6,
-.table, table, th, td, pre, code, .tocify, .tocify-header, .tocify-subheader,
+.table, table, th, td, .tocify, .tocify-header, .tocify-subheader,
 .caption, label, input, button, select {
-  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !important;
+  font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !important;
+}
+pre, code, pre span, code span {
+  font-family: "JetBrains Mono", Consolas, Monaco, "Courier New", monospace !important;
 }
 body {
   font-size: 15px;
@@ -37,18 +40,18 @@ h1, h2, h3, h4 {
   color: #0f172a;
 }
 .table, table {
-  font-family: "Inter", sans-serif !important;
+  font-family: "IBM Plex Sans", sans-serif !important;
   font-size: 13px;
 }
 .table th, table th {
-  font-family: "Inter", sans-serif !important;
+  font-family: "IBM Plex Sans", sans-serif !important;
   font-weight: 600;
 }
 .table td, table td {
-  font-family: "Inter", sans-serif !important;
+  font-family: "IBM Plex Sans", sans-serif !important;
 }
 .tocify {
-  font-family: "Inter", sans-serif !important;
+  font-family: "IBM Plex Sans", sans-serif !important;
 }
 </style>
 ```
@@ -84,7 +87,7 @@ showtext_auto()
 
 ```{=html}
 <div style="margin: 16px 0 28px 0; text-align: center;">
-  <img src="poster.png" alt="Poster" style="max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 8px; box-shadow: 0 4px 16px rgba(15, 23, 42, 0.08);" />
+  <img src="poster.png" alt="Poster" style="max-width: 100%; height: auto;" />
 </div>
 ```
 
